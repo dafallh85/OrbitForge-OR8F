@@ -1,0 +1,39 @@
+{
+  "name": "OrbitForge",
+  "symbol": "OR8F",
+  "description": "OrbitForge (OR8F) is a Solana-based digital token project focused on blockchain innovation, tokenization, decentralized technology, and the Solana ecosystem.",
+  "image": "https://raw.githubusercontent.com/dafallh85/OrbitForge-OR8F/main/logo_OR8F.png",
+  "external_url": "https://github.com/dafallh85/OrbitForge-OR8F",
+  "seller_fee_basis_points": 0,
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana Mainnet"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "1000000000"
+    },
+    {
+      "trait_type": "Mint Address",
+      "value": "EYfNKqyXA5usKTvCUcvvSp8xWkP1hsjw9rN6KfSWBHGw"
+    },
+    {
+      "trait_type": "Project",
+      "value": "OrbitForge"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/dafallh85/OrbitForge-OR8F/main/logo_OR8F.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
